@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+       <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+        rel="stylesheet"
+        />
+</head>
+<body class="bg-grey-50">
+    <header class="bg-white shadow px-24">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center">
+                <div class="bg-[#eca5a3] px-3 py-3 flex items-center justify-center ">
+                    <div class="w-16 h-16 flex items-center justify-center">
+                        <img src="./img/logo.png" alt="" class="w-full h-full object-contain">
+                    </div>
+                </div>
+                <nav class=" flex space-x-6 ml-12 text-grey-800 font-medium">
+                    <a href="#" class="hover:text-[#eca5a3]">Home</a>
+                    <a href="#" class="text-[#eca5a3]">Product</a>
+                    <a href="#" class="hover:text-[#eca5a3]">sale</a>
+                    <a href="#" class="hover:text-[#eca5a3]">Contact</a>
+                </nav>
+            </div>
+            <div class="flex items-center bg-[#eca5a3] ounded-full px-6 py-2">
+                <input type="text" placeholder="search" class="bg-transparent placeolder-white text-white focus:outline-none w-38 ">
+                <button class="text-white text-sm ml-1"><i class="ri-search-line"></i></button>
+            </div>
+            <div class="flex items-center space-x-4 px-4">
+                <button class="text-grey-800 hover:text-[#eca5a3] text-lg"> <i class="ri-shopping-cart-2-line"></i></button>
+                <button class="text-grey-800 hover:text-[#eca5a3] text-lg"> <i class="ri-menu-line"></i></button>
+            </div>
+        </div>
+    </header>
+
+
+    <section class="max-w-7xl mx-auto pt-24 pb-0 pl-24 pr-0 grid grid-cols-1 md:grid-cols-2 gap-6">
+       <div class="flex flex-col justify-center space-y-8">
+           <div class="flex flex-col items-start space-y-5">
+                <span class="bg-[#eca5a3] text-width px-2 py-0.5 rounded text-sm font-semibold">4.2</span>
+                <span class="text-sm text-grey-500 font-bold">MDR ZX310APLCE</span>
+           </div>
+           <h1 class="text-5xl font-bold text-grey-900">Wired Headset <br> with Mic </h1>
+           <div class="flex space-x-3">
+            <button class="bg-[#eca5a3] text-white px-6 py-2 rounded shadow hover:bg-[#fbdbd8]">Buy Now</button>
+            <button class="bg-[#eca5a3] text-white px-6 py-2 rounded text-xl font-bold" >+</button>
+           </div>
+           <p class="text-grey-500 max-w-md">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt similique quaerat, magnam eius temporibus eveniet neque vero voluptatem obcaecati esse hic accusantium maxime corporis amet itaque, molestiae non nobis molestias.</p>
+       </div> 
+       <div class=" realtive rounded-tl-lg overflow-hidden shadow-lg">
+        <img src="./img/abc1.png" alt="" class="w-full h-full object-cover "> 
+       
+        <div class="absolute bottom-4 right-4 bg-[#be6767] text-white px-6 py-3 rounded shadow font-bold text-lg">
+            255 USD
+        </div>
+       </div>
+    </section>
+</body>
+</html>
